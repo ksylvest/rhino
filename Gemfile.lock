@@ -76,7 +76,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux-gnu
@@ -141,7 +141,7 @@ CHECKSUMS
   slop (4.10.1) sha256=844322b5ffcf17ed4815fdb173b04a20dd82b4fd93e3744c88c8fafea696d9c7
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
-  zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
+  zeitwerk (2.8.4) sha256=f400b6ff8361e23f594b17853d8a122a18a48666c8e7f68213db426b3b2681d2
 
 RUBY VERSION
   ruby 4.0.9
